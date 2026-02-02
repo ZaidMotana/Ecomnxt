@@ -1,0 +1,87 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  @apply bg-gray-950 text-white overflow-x-hidden;
+}
+
+/* Global Custom Scrollbar */
+@layer utilities {
+  /* For Webkit browsers (Chrome, Edge, Safari) */
+  ::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: transparent;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    @apply bg-white/20 rounded-full transition-colors duration-300;
+    border: 2px solid transparent;
+    background-clip: content-box;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    @apply bg-white/40;
+  }
+
+  /* For Firefox */
+  * {
+    scrollbar-width: thin;
+    scrollbar-color: rgba(255, 255, 255, 0.2) transparent;
+  }
+}
+
+/* Hide scrollbar for elements that need it hidden but functional */
+.scrollbar-hide::-webkit-scrollbar {
+    display: none;
+}
+.scrollbar-hide {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+}
+
+/* Custom Thin Scrollbar for Specific Panels */
+.custom-scrollbar::-webkit-scrollbar {
+    width: 4px;
+    height: 4px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb {
+    @apply bg-white/10 rounded-full transition-colors;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb:hover {
+    @apply bg-white/30;
+}
+
+.light .bg-gray-950 { background-color: #f9fafb !important; }
+.light .bg-gray-950\/80 { background-color: rgba(249,250,251,0.8) !important; }
+.light .bg-black { background-color: #ffffff !important; }
+.light .bg-gray-900 { background-color: #f3f4f6 !important; }
+.light .bg-\[\#0a0a0a\] { background-color: #ffffff !important; }
+.light .bg-\[\#111\] { background-color: #ffffff !important; }
+.light .bg-\[\#1a1a1a\] { background-color: #f7fafc !important; }
+.light .text-white { color: #111827 !important; }
+.light .text-gray-300 { color: #374151 !important; }
+.light .text-gray-400 { color: #4b5563 !important; }
+.light .text-gray-500 { color: #6b7280 !important; }
+.light .border-white\/5 { border-color: #e5e7eb !important; }
+.light .border-white\/10 { border-color: #e5e7eb !important; }
+.light .bg-white\/5 { background-color: rgba(0,0,0,0.05) !important; }
+.light .bg-white\/10 { background-color: rgba(0,0,0,0.08) !important; }
+.light .bg-white\/20 { background-color: rgba(0,0,0,0.12) !important; }
+.light .hover\:bg-white\/5:hover { background-color: rgba(0,0,0,0.05) !important; }
+.light .hover\:bg-white\/10:hover { background-color: rgba(0,0,0,0.08) !important; }
+.light .from-black\/80 { --tw-gradient-from: rgba(0,0,0,0.2) !important; }
+.light .placeholder-gray-500::placeholder { color: #6b7280 !important; }
+.light * { scrollbar-color: rgba(0,0,0,0.3) transparent; }
+.light .custom-scrollbar::-webkit-scrollbar-thumb { background: rgba(0,0,0,0.15) !important; }
+.light .custom-scrollbar::-webkit-scrollbar-thumb:hover { background: rgba(0,0,0,0.25) !important; }
